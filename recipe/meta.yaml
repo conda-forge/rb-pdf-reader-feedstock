@@ -1,5 +1,5 @@
 {% set name = "pdf-reader" %}
-{% set version = "2.15.1" %}
+{% set version = "2.19.0" %}
 
 package:
   name: rb-{{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://rubygems.org/downloads/{{ name }}-{{ version }}.gem
-    sha256: 18c6a986a84a3117fa49f4279fc2de51f5d2399b71833df5d2bccd595c7068ce
+    sha256: 3a776f25b96e944d303f70f81248ea3577cdceb09a80c3cebae765f54a727a4b
 
 build:
   noarch: generic
